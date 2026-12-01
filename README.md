@@ -26,10 +26,8 @@ I build **cloud security automation, identity governance workflows, and Infrastr
 
 | Project | Stack | Highlights |
 | :--- | :--- | :--- |
-| **[AI-Powered Cloud Security Auditor](https://github.com/devptl23)** | `Python (Boto3)` `AWS Bedrock` `Terraform` `GitHub Actions` | Scans **AWS IAM policies, S3 buckets, and EC2 instances** for misconfigurations; enforces **Terraform** validation and security scanning in **GitHub Actions CI/CD**; includes reusable least-privilege **IAM & VPC** templates. |
-| **[OrbitalSync — NASA Space Apps Winner](https://github.com/devptl23)** | `Python` `Flask` `Docker` `REST API` `Three.js` | Real-time 3D tracker visualizing **1,000+ active satellites** with containerized Flask backend and SGP4 orbit propagation (**98% accuracy**, `<5s` queries). |
-
-*(Replace the project links above with your exact repo URLs!)*
+| **[AI-Powered Cloud Security Auditor](https://github.com/devptl23/cloud-security-ai-auditor)** | `Python (Boto3)` `AWS Bedrock` `Terraform` `GitHub Actions` | Audits **AWS S3 buckets** (encryption, public access blocks, versioning, logging) via **Python (Boto3)** and **AWS Bedrock**, with **Terraform** test buckets and **GitHub Actions** IaC validation & Checkov security scanning. |
+| **[OrbitalSync — NASA Space Apps Winner](https://github.com/devptl23/OrbitalSync)** | `Python` `Flask` `REST API` `Three.js` | Real-time 3D satellite tracker visualizing live CelesTrak/NORAD TLE feeds via a **Flask REST API** backend and **Three.js** frontend. |
 
 ---
 
